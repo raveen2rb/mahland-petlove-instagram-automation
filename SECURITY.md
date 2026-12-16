@@ -1,28 +1,49 @@
-# Security and Disclosure
+# Security & Privacy
 
-This repository is a public portfolio and documentation project. It is not the production application repository and must not contain secrets or private business data.
+## چرا اطلاعات API و دسترسی‌ها در این نمونه‌کار قرار نگرفته‌اند؟
 
-## Never publish
+این مخزن یک ویترین عمومی برای معرفی پروژه است. هدف آن نمایش راهکار و قابلیت‌های سیستم به مشتریان و بازدیدکنندگان است، نه انتشار دسترسی به حساب‌ها یا زیرساخت واقعی کسب‌وکار.
 
-- API keys, access tokens, refresh tokens, OAuth client secrets, or session cookies.
-- Database credentials, encryption keys, passwords, or private environment files.
-- Production webhook URLs or private server addresses.
-- Customer names, Instagram handles, message contents, phone numbers, or other personal information.
-- Raw logs or workflow exports containing sensitive values.
+به همین دلیل، اطلاعات محرمانه‌ای مانند **API Key، Access Token، رمز عبور، اطلاعات ورود، آدرس خصوصی سرویس‌ها و Webhookها** عمداً در این مخزن قرار داده نشده‌اند.
 
-## Before adding screenshots
+انتشار این اطلاعات می‌تواند امکان دسترسی غیرمجاز به حساب‌ها، داده‌ها یا سرویس‌های متصل را فراهم کند. حذف آن‌ها یک اقدام آگاهانه برای محافظت از اطلاعات مشتریان و زیرساخت پروژه است.
 
-Review every screenshot at full resolution. Blur or crop:
+## چه اطلاعاتی در تصاویر و نمونه‌های عمومی نمایش داده نمی‌شوند؟
 
-- Browser address bars if they expose private domains or internal paths.
-- Account IDs, email addresses, usernames, and personal data.
-- API keys, tokens, QR codes, session identifiers, and credential fields.
-- Any customer conversation or private business information.
+- کلیدهای API، توکن‌ها و اطلاعات احراز هویت
+- رمزهای عبور و اطلاعات ورود به حساب‌های متصل
+- آدرس‌های خصوصی سرور و Webhook
+- اطلاعات شخصی مشتریان و محتوای پیام‌های خصوصی
+- هر داده‌ای که بتوان از آن برای شناسایی یا دسترسی به حساب‌ها و سرویس‌های واقعی استفاده کرد
 
-## Before publishing n8n exports
+## آیا نبود اطلاعات API به معنی استفاده نکردن از API است؟
 
-If workflow JSON is ever added, inspect every node, credential reference, expression, sticky note, URL, and sample payload. Replace sensitive values with clearly fictional placeholders. Do not assume that removing the credentials section is sufficient.
+خیر. پروژه برای ارتباط با سرویس‌های موردنیاز از API استفاده می‌کند؛ اما اطلاعات محرمانه اتصال باید در محیط امن اجرا پیکربندی شوند و نباید در یک مخزن عمومی GitHub منتشر شوند.
 
-## Reporting a vulnerability
+**این مخزن برای معرفی پروژه و قابلیت‌های آن است؛ اطلاعات محرمانه و دسترسی‌های عملیاتی عمداً خارج از آن نگهداری می‌شوند.**
 
-Do not post secrets or exploitable production details in a public issue. Contact the repository owner privately through the GitHub profile.
+---
+
+# Security & Privacy
+
+## Why are API credentials and access details not included?
+
+This repository is a public showcase of the project. It is designed to present the solution and its capabilities—not to expose access to real business accounts or infrastructure.
+
+For that reason, confidential information such as **API keys, access tokens, passwords, login credentials, private service addresses, and webhook URLs** is intentionally excluded.
+
+Publishing these details could allow unauthorized access to connected accounts, data, or services. Keeping them out of this repository is a deliberate measure to protect customer information and project infrastructure.
+
+## What is kept out of public screenshots and examples?
+
+- API keys, access tokens, and authentication details
+- Passwords and credentials for connected accounts
+- Private server addresses and webhook URLs
+- Customer personal information and private messages
+- Any data that could identify or provide access to real accounts or services
+
+## Does the absence of API credentials mean the project does not use APIs?
+
+No. The project uses APIs to communicate with the required services. However, confidential connection details must be configured securely in the runtime environment and must never be published in a public GitHub repository.
+
+**This repository showcases the project and its capabilities. Confidential credentials and operational access details are intentionally kept separate.**
