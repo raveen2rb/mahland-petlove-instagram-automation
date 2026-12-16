@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-6C63FF" alt="Portfolio case study" />
   <img src="https://img.shields.io/badge/Platform-Instagram-E4405F" alt="Instagram" />
-  <img src="https://img.shields.io/badge/Automation-n8n- orange" alt="n8n" />
+  <img src="https://img.shields.io/badge/Automation-n8n-orange" alt="n8n" />
   <img src="https://img.shields.io/badge/Integration-BoxAPI-2563EB" alt="BoxAPI" />
 </p>
 
