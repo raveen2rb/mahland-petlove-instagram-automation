@@ -25,11 +25,11 @@ The platform combines a web-based administration panel with API integrations and
 
 ## Product walkthrough
 
-The screenshots below follow the exact order of the application walkthrough. Replace each clearly marked placeholder with the corresponding image in the `screenshots/` directory.
+The screenshots below show the application in the order an operator would use it.
 
 ### 1. Panel login
 
-<!-- IMAGE SLOT 01: Add screenshots/01-login-panel.png here. Keep the screenshot wide and crop browser chrome if appropriate. -->
+![ورود به پنل — Panel login](screenshots/01-login-panel.png.PNG)
 
 > **Screenshot 01 — Login panel**  
 > _Image placeholder: `screenshots/01-login-panel.png`_
@@ -38,7 +38,7 @@ The panel uses an authentication screen to provide controlled access to the admi
 
 ### 2. Workspace selection
 
-<!-- IMAGE SLOT 02: Add screenshots/02-workspace-selection.png here. -->
+![انتخاب فضای کاری — Workspace selection](screenshots/02-workspace-selection.png.PNG)
 
 > **Screenshot 02 — Workspace selection**  
 > _Image placeholder: `screenshots/02-workspace-selection.png`_
@@ -52,7 +52,7 @@ Each workspace has its own campaign context, helping prevent one business's camp
 
 ### 3. Main dashboard
 
-<!-- IMAGE SLOT 03: Add screenshots/03-main-dashboard.png here. -->
+![داشبورد اصلی — Main dashboard](screenshots/03-main-dashboard.png.PNG)
 
 > **Screenshot 03 — Main dashboard**  
 > _Image placeholder: `screenshots/03-main-dashboard.png`_
@@ -61,7 +61,7 @@ The dashboard is the central entry point for managing the selected workspace and
 
 ### 4. Campaign management
 
-<!-- IMAGE SLOT 04: Add screenshots/04-campaign-management.png here. -->
+![مدیریت کمپین‌ها — Campaign management](screenshots/04-campaign-management.png.PNG)
 
 > **Screenshot 04 — Campaign management**  
 > _Image placeholder: `screenshots/04-campaign-management.png`_
@@ -70,7 +70,7 @@ Campaign management brings the workspace's automation campaigns into one place. 
 
 ### 5. Campaign creation
 
-<!-- IMAGE SLOT 05: Add screenshots/05-create-campaign.png here. -->
+![ساخت کمپین — Create campaign](screenshots/05-create-campaign.png.PNG)
 
 > **Screenshot 05 — Create campaign**  
 > _Image placeholder: `screenshots/05-create-campaign.png`_
@@ -88,7 +88,7 @@ The exact available fields depend on the configured campaign options.
 
 ### 6. n8n workflows
 
-<!-- IMAGE SLOT 06: Add screenshots/06-n8n-workflow.png here. -->
+![گردش‌کار n8n — n8n workflow](screenshots/06-n8n-workflow.png.PNG)
 
 > **Screenshot 06 — n8n workflow**  
 > _Image placeholder: `screenshots/06-n8n-workflow.png`_
@@ -237,6 +237,12 @@ This project demonstrates the ability to combine a business-facing web applicati
 │   ├── MAHLAND.md
 │   └── PETLOVE.md
 └── screenshots/
+    ├── 01-login-panel.png.PNG
+    ├── 02-workspace-selection.png.PNG
+    ├── 03-main-dashboard.png.PNG
+    ├── 04-campaign-management.png.PNG
+    ├── 05-create-campaign.png.PNG
+    ├── 06-n8n-workflow.png.PNG
     └── README.md
 ```
 
