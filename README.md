@@ -31,17 +31,11 @@ The screenshots below show the application in the order an operator would use it
 
 ![ورود به پنل — Panel login](screenshots/01-login-panel.png.PNG)
 
-> **Screenshot 01 — Login panel**  
-> _Image placeholder: `screenshots/01-login-panel.png`_
-
 The panel uses an authentication screen to provide controlled access to the administration area.
 
 ### 2. Workspace selection
 
 ![انتخاب فضای کاری — Workspace selection](screenshots/02-workspace-selection.png.PNG)
-
-> **Screenshot 02 — Workspace selection**  
-> _Image placeholder: `screenshots/02-workspace-selection.png`_
 
 After entering the panel, the operator can choose between the two configured workspaces:
 
@@ -54,26 +48,17 @@ Each workspace has its own campaign context, helping prevent one business's camp
 
 ![داشبورد اصلی — Main dashboard](screenshots/03-main-dashboard.png.PNG)
 
-> **Screenshot 03 — Main dashboard**  
-> _Image placeholder: `screenshots/03-main-dashboard.png`_
-
 The dashboard is the central entry point for managing the selected workspace and accessing its automation features.
 
 ### 4. Campaign management
 
 ![مدیریت کمپین‌ها — Campaign management](screenshots/04-campaign-management.png.PNG)
 
-> **Screenshot 04 — Campaign management**  
-> _Image placeholder: `screenshots/04-campaign-management.png`_
-
 Campaign management brings the workspace's automation campaigns into one place. The panel supports campaign lifecycle states such as draft, active, and paused, allowing an operator to manage campaigns without editing workflow logic for every routine change.
 
 ### 5. Campaign creation
 
 ![ساخت کمپین — Create campaign](screenshots/05-create-campaign.png.PNG)
-
-> **Screenshot 05 — Create campaign**  
-> _Image placeholder: `screenshots/05-create-campaign.png`_
 
 The campaign setup flow is designed around the information needed for a comment-triggered Instagram interaction, including:
 
@@ -89,9 +74,6 @@ The exact available fields depend on the configured campaign options.
 ### 6. n8n workflows
 
 ![گردش‌کار n8n — n8n workflow](screenshots/06-n8n-workflow.png.PNG)
-
-> **Screenshot 06 — n8n workflow**  
-> _Image placeholder: `screenshots/06-n8n-workflow.png`_
 
 n8n orchestrates the automation workflow behind the panel. The web application manages campaign configuration, while workflow execution and external service interactions are handled through the automation layer and connected APIs.
 
